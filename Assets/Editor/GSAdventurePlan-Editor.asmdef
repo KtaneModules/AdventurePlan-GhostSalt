@@ -1,0 +1,10 @@
+{
+  "name": "GSAdventurePlan-Editor",
+  "references": [
+    "GSAdventurePlan"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
